@@ -1,0 +1,197 @@
+#EXTM3U
+#EXTINF:-1,Crooner Radio
+https://direct.croonerradio.fr/croonerradio-hifi.mp3
+#EXTINF:-1,Crooner Radio American
+http://croonerradio_american.ice.infomaniak.ch/croonerradio-american-midfi.mp3
+#EXTINF:-1,Crooner Radio Barbra Streisand
+http://croonerradio_barbrastreisand.ice.infomaniak.ch/croonerradio-barbrastreisand-midfi.mp3
+#EXTINF:-1,Crooner Radio Celine Dion
+http://croonerradio_celinedion.ice.infomaniak.ch/croonerradio-celinedion-midfi.mp3
+#EXTINF:-1,Crooner Radio Classic Gold
+http://croonerradio_classicgold.ice.infomaniak.ch/croonerradio-classicgold-midfi.mp3
+#EXTINF:-1,Crooner Radio Dean Martin
+http://croonerradio_deanmartin.ice.infomaniak.ch/croonerradio-deanmartin-midfi.mp3
+#EXTINF:-1,Crooner Radio Elvis Presley
+http://croonerradio_elvispresley.ice.infomaniak.ch/croonerradio-elvispresley-midfi.mp3
+#EXTINF:-1,Crooner Radio Frank Sinatra
+http://croonerradio_franksinatra.ice.infomaniak.ch/croonerradio-franksinatra-midfi.mp3
+#EXTINF:-1,Crooner Radio Frenchy
+http://croonerradio_frenchy.ice.infomaniak.ch/croonerradio-frenchy-midfi.mp3
+#EXTINF:-1,Crooner Radio Gentlemen Drivers
+http://croonerradio_gentlemendrivers.ice.infomaniak.ch/croonerradio-gentlemendrivers-midfi.mp3
+#EXTINF:-1,Crooner Radio Italiano
+http://croonerradio_italiano.ice.infomaniak.ch/croonerradio-italiano-midfi.mp3
+#EXTINF:-1,Crooner Radio Julio Iglesias
+http://croonerradio_julioiglesias.ice.infomaniak.ch/croonerradio-julioiglesias-midfi.mp3
+#EXTINF:-1,Crooner Radio Legends
+http://croonerradio_legends.ice.infomaniak.ch/croonerradio-legends-midfi.mp3
+#EXTINF:-1,Crooner Radio Love
+http://croonerradio_love.ice.infomaniak.ch/croonerradio-love-midfi.mp3
+#EXTINF:-1,Crooner Radio Michael Buble
+http://croonerradio_michaelbuble.ice.infomaniak.ch/croonerradio-michaelbuble-midfi.mp3
+#EXTINF:-1,Crooner Radio Premium
+http://croonerradio_inprivate.ice.infomaniak.ch/croonerradio-inprivate-midfi.mp3
+#EXTINF:-1,Crooner Radio Summer
+http://croonerradio_summer.ice.infomaniak.ch/croonerradio-summer-midfi.mp3
+#EXTINF:-1,Crooner Radio Zen
+http://croonerradio_zen.ice.infomaniak.ch/croonerradio-zen-midfi.mp3
+#EXTINF:-1,Radio Bruno Made In Italy
+https://stream2.xdevel.com/audio1s975355-54/stream/icecast.audio
+#EXTINF:-1,Radio Bruno
+https://stream1.xdevel.com/audio4s975355-254/stream/icecast.audio
+#EXTINF:-1,Radio Bruno Gold
+https://stream2.xdevel.com/audio2s975355-55/stream/icecast.audio
+#EXTINF:-1,Radio Bruno Top 40
+https://stream2.xdevel.com/audio0s975355-53/stream/icecast.audio
+Radio Bruno Rock Station
+https://stream5.xdevel.com/audio2s975906-622/stream/icecast.audio
+#EXTINF:-1,Radio Monte Carlo
+http://montecarlo.hostingradio.ru/montecarlo128.mp3
+#EXTINF:-1,Radio Monte-Carlo - Bossa Nova
+http://montecarlo.hostingradio.ru/mcbossa96.aacp
+#EXTINF:-1,Radio Monte-Carlo - Covers
+http://montecarlo.hostingradio.ru/mccovers96.aacp
+#EXTINF:-1,Radio Monte-Carlo - France
+http://montecarlo.hostingradio.ru/france96.aacp
+#EXTINF:-1,Radio Monte-Carlo - Gold Collection
+http://montecarlo.hostingradio.ru/mcgold96.aacp
+#EXTINF:-1,Radio Monte-Carlo  - Golf Cup
+http://montecarlo.hostingradio.ru/golfcup96.aacp
+#EXTINF:-1,Radio Monte-Carlo - Monte Italiano
+http://montecarlo.hostingradio.ru/italiano96.aacp
+#EXTINF:-1,Radio Monte-Carlo - Summertime
+http://montecarlo.hostingradio.ru/summertime96.aacp
+#EXTINF:-1,Radio Monte-Carlo - Sweet
+http://montecarlo.hostingradio.ru/mcsweet96.aacp
+#EXTINF:-1,Radio Monte-Carlo - Winter Cup
+http://montecarlo.hostingradio.ru/wintercup96.aacp
+#EXTINF:-1,Radio Monte-Carlo - Wonderful Blues
+http://montecarlo.hostingradio.ru/blues96.aacp
+#EXTINF:-1,Radio Monte-Carlo - Jazz of Time
+http://montecarlo.hostingradio.ru/mcjazz96.aacp
+#EXTINF:-1,Radio Monte-Carlo - Love
+http://montecarlo.hostingradio.ru/pesniolyubvi96.aacp
+#EXTINF:-1,DFM - Festivals Gold
+http://dfm.hostingradio.ru/festivalgold96.aacp
+#EXTINF:-1,DFM - Pop Gold 1990s
+http://dfm.hostingradio.ru/popgold9096.aacp
+#EXTINF:-1,DFM - Pop Gold 2000s
+http://dfm.hostingradio.ru/popgold0096.aacp
+#EXTINF:-1,DFM - Pop Gold 2010s
+http://dfm.hostingradio.ru/popgold1096.aacp
+#EXTINF:-1,DFM - Pop Gold 2020s
+http://dfm.hostingradio.ru/popgold2096.aacp
+#EXTINF:-1,DFM -              
+http://dfm.hostingradio.ru/saddance96.aacp
+#EXTINF:-1,DFM - 90- 
+http://dfm.hostingradio.ru/disc9096.aacp
+#EXTINF:-1,Radio Record-FM
+http://radiorecord.hostingradio.ru/mdl96.aacp
+#EXTINF:-1,Radio Record (320)
+http://116.203.44.23:8000/record320
+#EXTINF:-1,Radio Record-               90
+http://radiorecord.hostingradio.ru/sd9096.aacp
+#EXTINF:-1,Radio Record-80 (64)
+http://radiorecord.hostingradio.ru/198064.aacp
+#EXTINF:-1,Radio Record-00 (64)
+http://radiorecord.hostingradio.ru/200064.aacp
+#EXTINF:-1,Radio Retro FM (        )
+http://listen7.myradio24.com:9000/retro
+#EXTINF:-1,Radio Retro FM  (Moscow)
+http://emgregion.hostingradio.ru:8064/moscow.retrofm.mp3
+#EXTINF:-1,Radio Retro FM (           )
+http://emgregion.hostingradio.ru:8064/vladikavkaz.retrofm.mp3
+#EXTINF:-1,Radio Retro FM-80
+http://retro.hostingradio.ru:8014/retro80-128.mp3
+#EXTINF:-1,Radio Retro FM-90
+http://retro.hostingradio.ru:8014/retro90-128.mp3
+#EXTINF:-1,Radio Retro FM-Vecherinka
+http://stream1.hostingradio.ru:8010/20_mp3_128
+#EXTINF:-1,Radio Retro FM - San-Remo
+http://hls-01-sanremo.emgsound.ru/5/playlist.m3u8
+#EXTINF:-1,Acoustic Vocal Chillout / zen.donleone
+http://music.donleone.online:8448/acoustic_vocal_chillout?b9097a435997aae770e66a1e
+#EXTINF:-1,Summer Chill House / di.donleone
+http://music.donleone.online:8448/summer_chill_house?b9097a435997aae770e66a1e
+#EXTINF:-1,Vocal Chillout / tunes.donleone
+http://music.donleone.online:8448/vocal_chillout_rt?b9097a435997aae770e66a1e
+#EXTINF:-1,Vocal Chillout / di.donleone
+http://music.donleone.online:8448/vocal_chillout?b9097a435997aae770e66a1e
+#EXTINF:-1,Vocal Chillout / zen.donleone
+http://music.donleone.online:8448/vocal_chillout_zr?b9097a435997aae770e66a1e
+#EXTINF:-1,Bossa Nova / tunes.donleone
+http://music.donleone.online:8448/bossa_nova_rt?b9097a435997aae770e66a1e
+#EXTINF:-1,Cafe de Paris / tunes.donleone
+http://music.donleone.online:8448/cafe_de_paris?b9097a435997aae770e66a1e
+#EXTINF:-1,Top Hits / tunes.donleone
+http://music.donleone.online:8448/top_hits?b9097a435997aae770e66a1e
+#EXTINF:-1,Vocal Lounge / tunes.donleone
+http://music.donleone.online:8448/vocal_lounge_rt?b9097a435997aae770e66a1e
+#EXTINF:-1,Vocal New Age / tunes.donleone
+http://music.donleone.online:8448/vocal_new_age_rt?b9097a435997aae770e66a1e
+#EXTINF:-1,Vocal Lounge / di.donleone
+http://music.donleone.online:8448/vocal_lounge?b9097a435997aae770e66a1e
+#EXTINF:-1,Paris Cafe / jazz.donleone
+http://music.donleone.online:8448/paris_cafe?b9097a435997aae770e66a1e
+#EXTINF:-1,Sinatra Style / jazz.donleone
+http://music.donleone.online:8448/sinatra_style?b9097a435997aae770e66a1e
+#EXTINF:-1,Vocal Legends / jazz.donleone
+http://music.donleone.online:8448/vocal_legends?b9097a435997aae770e66a1e
+#EXTINF:-1,Smooth Vocal Beats
+http://music.donleone.online:8448/smooth_vocal_beats?b9097a435997aae770e66a1e
+#EXTINF:-1,Music To Drink Coffee To
+http://music.donleone.online:8448/music_to_drink_coffee_to?b9097a435997aae770e66a1e
+#EXTINF:-1,Acoustic Vocal Chillout
+http://music.donleone.online:8448/acoustic_vocal_chillout_pl?b9097a435997aae770e66a1e
+#EXTINF:-1,Acoustic Vocal Trance
+http://music.donleone.online:8448/acoustic_vocal_trance?b9097a435997aae770e66a1e
+#EXTINF:-1,Cafe Brazil
+http://music.donleone.online:8448/cafe_brazil?b9097a435997aae770e66a1e
+#EXTINF:-1,Love Music
+http://donleone.online:8448/love_music?b9097a435997aae770e66a1e
+#EXTINF:-1,Vocal New Age / zen.donleone
+http://music.donleone.online:8448/vocal_new_age?b9097a435997aae770e66a1e
+#EXTINF:-1,Gregorian Chant / classical.donleone
+http://music.donleone.online:8448/gregorian_chant?b9097a435997aae770e66a1e
+#EXTINF:-1,Vocal / radcap.ru
+http://79.120.77.11:8000/vocal
+#EXTINF:-1,Italo Pop / radcap.ru
+http://213.141.131.10:8000/italopop
+#EXTINF:-1,Radio Paradise Mellow
+http://stream.radioparadise.com/mellow-flacm
+#EXTINF:-1,Radio Paradise
+http://stream.radioparadise.com/flacm
+#EXTINF:-1,TNT MUSIC
+https://strm.yandex.ru/kal/fm_tnt_music_fm/fm_tnt_music_fm0.m3u8
+#EXTINF:-1,France
+https://mc-france.hostingradio.ru/france96.aacp
+#EXTINF:-1,Relax Hits / 1a-webradio-de
+https://stream.saw-musikwelt.de/saw-goodlife/mp3-192/1A-APP/stream.mp3
+#EXTINF:-1,Turkish Pop / radcap.ru
+http://213.141.131.10:8000/turkishpop
+#EXTINF:-1,Italia On Air Radio / 1.fm
+https://strm112.1.fm/italiaonair_mobile_mp3
+#EXTINF:-1,Italy / 101.ru
+https://pub0102.101.ru:8443/stream/pro/aac/64/65
+#EXTINF:-1,Frequence 3   Gold
+http://ice1.ikoula.net-radio.fr:80/frequence3gold.flac
+#EXTINF:-1,Joy Hits  Radio
+http://joyhits.online/joyhits.flac.ogg
+#EXTINF:-1,Le Son Parisien
+http://stream.lesonparisien.com/live.flac
+#EXTINF:-1,Naim Radio
+http://mscp3.live-streams.nl:8360/flac.flac
+#EXTINF:-1,Open Broadcast
+http://stream.openbroadcast.org:80/openbroadcast.flac
+#EXTINF:-1,Oxygen Music
+https://oxygenmusic.hu:8443/oxygenmusic_flac
+#EXTINF:-1,Radio Bias
+https://admin.biasradio.com/radio/8000/flac
+#EXTINF:-1,Radio Kemonia
+http://kemoniastreaming2.net:8060/stream
+#EXTINF:-1,Sector 90s
+http://89.223.45.5:8000/next-flac
+#EXTINF:-1,Shaman - Eurodisco
+http://harddanceradio.ddns.is74.ru:9000/eurodisco.ogg
+#EXTINF:-1,SuperStereo4 - Soft music
+http://198.204.228.202:8030/flac
